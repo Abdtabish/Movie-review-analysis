@@ -1,0 +1,23 @@
+# Virtual environments
+venv/
+env/
+myenv/
+
+# Python cache
+pycache/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
